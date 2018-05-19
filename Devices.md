@@ -4,9 +4,17 @@ There are two aspects of devices:
 
 # Jarolift components known to work with this software
 
-* lala
+## Known to work
+* TDRR 01W
 
+  Wall-mount receiver 1-channel
+![](picts/jaro-tdrr01w.jpg)
 
+## Needs testing:
+* TDRRT-01W 
+  
+  Wall-mount receiver 1-channel with programmable clock
+![](picts/jaro-tdrrt01w.jpg)
 ***
 
 
