@@ -10,7 +10,6 @@ There are two aspects of devices:
   Wall-mount receiver 1-channel
 ![](picts/jaro-tdrr01w.jpg)
 
-## Needs testing:
 * TDRRT-01W 
   
   Wall-mount receiver 1-channel with programmable clock
