@@ -54,3 +54,7 @@ The dongle intializes all serial numbers and sets the dongle's device counter to
 Fill the MQTT configuration fields. Authorization with Username+Passwort is optional.
 Important: the MQTT Client ID must be unique (from the MQTT server's view). This should be automatically achieved with a default value "JaroliftDongle-" and the ESP ID in hex appended. Note that this is not guaranteed to be unique, if you experience quick repeating disconnect/connect actions with the MQTT server, a non unique client id may be one cause.
 If you have more than one Jarolift Dongle in your network, you most probably want each of them having a unique device topic, too.
+
+
+#### Learn your receivers
+After configuring network + jarolift specific settings, you can learn your shutters and receivers to recognize the dongle.
