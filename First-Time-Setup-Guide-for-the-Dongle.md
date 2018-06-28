@@ -57,4 +57,4 @@ If you have more than one Jarolift Dongle in your network, you most probably wan
 
 
 #### Learn your receivers
-After configuring network + jarolift specific settings, you can learn your shutters and receivers to recognize the dongle.
+see separate Wiki page
