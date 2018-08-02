@@ -1,6 +1,6 @@
 # How to use with FHEM
 
-Create a device in FHEM of the type MQTT_DEVICE, assuming that the FHEM-MQTT-connection is already set up properly.
+Create a device in FHEM of the type MQTT_DEVICE, assuming that the FHEM-MQTT-connection is already set up properly. See [FHEM-Wike](https://wiki.fhem.de/wiki/MQTT) how to set up MQTT.
 
 `define RolloSleepRoom MQTT_DEVICE`
 
