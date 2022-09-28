@@ -16,5 +16,7 @@ Two Options:
 2. Put the receiver into learning mode by pressing a specific key combination, in the device manuals this is described as "copying an existing radio code" 
 
 
+Troubleshooting:
+- If the learn modus doesn't work, first try another "channel serial number prefix" and check mark "save prefix and generate channel serial numbers"
 
 (unfinished)
